@@ -20,7 +20,7 @@ def G(usuario,senha):
 			E('🚀 Executando!');H(usuario,senha);break
 		except:E('❌ Algo deu errado')
 def H(usuario,senha):
-	P='consulta';K='frame';G=None;M=R();M.add_experimental_option('detach',True);A=Q.Chrome(options=M);A.maximize_window();A.get('http://sdf33/pontonet/');D=S(A,15);D.until(C.presence_of_element_located((B.TAG_NAME,K)));H=A.find_elements(B.TAG_NAME,K);I=G
+	P='consulta';K='frame';G=None;M=R();M.add_experimental_option('detach',True);A=Q.Chrome(options=M);A.maximize_window();A.get('https://pontonet.anm.gov.br/');D=S(A,15);D.until(C.presence_of_element_located((B.TAG_NAME,K)));H=A.find_elements(B.TAG_NAME,K);I=G
 	for F in H:
 		A.switch_to.default_content();A.switch_to.frame(F)
 		if'Registrar Horário'in A.page_source:I=F;break
